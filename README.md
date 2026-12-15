@@ -1,6 +1,6 @@
 **About Me:**
 
-I'm currently a 4th-year computational biology B.S./data science M.S. at the University of Southern California. I study bio/data science in school but I also code a lot for fun :D
+AI Architect Intern @ XiFin
 
 -------
 
