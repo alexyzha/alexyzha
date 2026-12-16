@@ -1,9 +1,3 @@
-**About Me:**
-
-AI Architect Intern @ XiFin
-
--------
-
 **Language Stats:**
 
 <!--START_SECTION:waka-->
