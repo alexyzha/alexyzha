@@ -3,7 +3,7 @@
 <!--START_SECTION:waka-->
 
 ```c++
-From: 10 April 2025 - To: 23 December 2026
+From: 10 April 2025 - To: 24 December 2026
 
 Total Time: 873 hrs 37 mins
 
